@@ -5,7 +5,7 @@ My practice programs, organised by topic.
 <!-- dsa-progress:start -->
 ### Progress
 
-**1 practice file** · **1 topic** · **0 active days in the last 30 days**
+**3 practice files** · **2 topics** · **2 active days in the last 30 days**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dsa-activity-dark.svg" />
@@ -16,6 +16,7 @@ My practice programs, organised by topic.
 | Topic | Practice files | Last practised |
 | --- | ---: | --- |
 | [Arrays](arrays/) | 1 | 2026-10-05 |
+| [Patterns](patterns/) | 2 | 2026-11-27 |
 
 <details>
 <summary>Browse practice files</summary>
@@ -23,6 +24,11 @@ My practice programs, organised by topic.
 **Arrays**
 
 - [MaxSubarraySumPrefix](arrays/MaxSubarraySumPrefix.java)
+
+**Patterns**
+
+- [Floydspattern](patterns/Floydspattern.java)
+- [hollowrectangle](patterns/hollowrectangle.java)
 
 </details>
 <!-- dsa-progress:end -->
