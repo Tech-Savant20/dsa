@@ -2,3 +2,5 @@
 input.txt
 output.txt
 code.java
+__pycache__/
+*.py[cod]
