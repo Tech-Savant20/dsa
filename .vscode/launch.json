@@ -1,0 +1,28 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Floydspattern",
+            "request": "launch",
+            "mainClass": "patterns.Floydspattern",
+            "projectName": "dsa_4a751e45"
+        },
+        {
+            "type": "java",
+            "name": "hollowrectangle",
+            "request": "launch",
+            "mainClass": "patterns.hollowrectangle",
+            "projectName": "dsa_4a751e45"
+        },
+        {
+            "type": "java",
+            "name": "Run current Java file in terminal",
+            "request": "launch",
+            "mainClass": "${file}",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}",
+            "javaExec": "C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.13.9-hotspot\\bin\\java.exe"
+        }
+    ]
+}

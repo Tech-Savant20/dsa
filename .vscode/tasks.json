@@ -4,9 +4,20 @@
         {
             "label": "Compile and run",
             "type": "shell",
-               "command": "java code.java < input.txt > output.txt",
+            "command": "java \"Main.java\" < \"input.txt\" > \"output.txt\"",
             "options": {
-                "cwd": "${workspaceFolder}"
+                "cwd": "${workspaceFolder}",
+                "shell": {
+                    "executable": "cmd.exe",
+                    "args": [
+                        "/d",
+                        "/c"
+                    ]
+                },
+                "env": {
+                    "JAVA_HOME": "C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.13.9-hotspot",
+                    "PATH": "C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.13.9-hotspot\\bin;${env:PATH}"
+                }
             },
             "presentation": {
                 "reveal": "always"
@@ -15,12 +26,13 @@
                 "kind": "build",
                 "isDefault": true
             },
-            "problemMatcher": []
+            "problemMatcher": [],
+            "detail": "Run Main.java with input.txt and write the result to output.txt."
         },
         {
             "label": "Open DSA Workspace",
             "type": "shell",
-            "command": "code code.java input.txt output.txt",
+            "command": "code Main.java input.txt output.txt",
             "options": {
                 "cwd": "${workspaceFolder}"
             },

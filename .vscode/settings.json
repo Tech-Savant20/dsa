@@ -6,5 +6,17 @@
             "default": true
         }
     ],
-    "java.debug.settings.onBuildFailureProceed": false
+    "java.debug.settings.onBuildFailureProceed": false,
+    "java.debug.settings.console": "integratedTerminal",
+    "java.debug.settings.enableRunDebugCodeLens": true,
+    "terminal.integrated.profiles.windows": {
+        "DSA Java 21": {
+            "path": "cmd.exe",
+            "env": {
+                "JAVA_HOME": "C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.13.9-hotspot",
+                "PATH": "C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.13.9-hotspot\\bin;${env:PATH}"
+            }
+        }
+    },
+    "terminal.integrated.defaultProfile.windows": "DSA Java 21"
 }
