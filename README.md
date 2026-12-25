@@ -5,7 +5,7 @@ My practice programs, organised by topic.
 <!-- dsa-progress:start -->
 ### Progress
 
-**3 practice files** · **2 topics** · **2 active days in the last 30 days**
+**3 practice files** · **2 topics** · **1 active day in the last 30 days**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dsa-activity-dark.svg" />
